@@ -1,0 +1,70 @@
+{
+  "dataset_source": "email_fraud_detection.csv",
+  "cleaned_dataset_path": "/content/artifacts/emails_step1_cleaned_features.csv",
+  "artifact_dir": "/content/artifacts",
+  "num_rows_clean": 100,
+  "target_classes": [
+    "fraud",
+    "normal"
+  ],
+  "train_rows": 80,
+  "test_rows": 20,
+  "stratified_split": true,
+  "random_state": 42,
+  "text_feature_col": "full_text",
+  "numeric_feature_cols": [
+    "char_len",
+    "word_count",
+    "avg_word_len",
+    "uppercase_ratio",
+    "digit_count",
+    "special_char_count",
+    "exclamation_count",
+    "question_count",
+    "url_count",
+    "has_url_flag",
+    "urgent_keyword_flag",
+    "promo_keyword_flag",
+    "finance_keyword_flag"
+  ],
+  "champion_model_name": "LogisticRegression",
+  "champion_model_path": "/content/artifacts/champion_logisticregression_pipeline.joblib",
+  "champion_metrics": {
+    "Model": "LogisticRegression",
+    "Fraud_Recall": 1.0,
+    "Test_Macro_F1": 1.0,
+    "Train_Macro_F1": 1.0,
+    "Overfit_Gap": 0.0
+  },
+  "reload_verified_identical": true,
+  "all_models_ranked": [
+    {
+      "Model": "LogisticRegression",
+      "Fraud_Recall": 1.0,
+      "Test_Macro_F1": 1.0,
+      "Train_Macro_F1": 1.0,
+      "Overfit_Gap": 0.0
+    },
+    {
+      "Model": "DecisionTree",
+      "Fraud_Recall": 1.0,
+      "Test_Macro_F1": 1.0,
+      "Train_Macro_F1": 1.0,
+      "Overfit_Gap": 0.0
+    },
+    {
+      "Model": "RandomForest",
+      "Fraud_Recall": 1.0,
+      "Test_Macro_F1": 1.0,
+      "Train_Macro_F1": 1.0,
+      "Overfit_Gap": 0.0
+    },
+    {
+      "Model": "HistGradientBoosting",
+      "Fraud_Recall": 1.0,
+      "Test_Macro_F1": 1.0,
+      "Train_Macro_F1": 1.0,
+      "Overfit_Gap": 0.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Model,Class,Precision,Recall,F1,Support
+LogisticRegression,fraud,1.0,1.0,1.0,10
+LogisticRegression,normal,1.0,1.0,1.0,10
+DecisionTree,fraud,1.0,1.0,1.0,10
+DecisionTree,normal,1.0,1.0,1.0,10
+RandomForest,fraud,1.0,1.0,1.0,10
+RandomForest,normal,1.0,1.0,1.0,10
+HistGradientBoosting,fraud,1.0,1.0,1.0,10
+HistGradientBoosting,normal,1.0,1.0,1.0,10

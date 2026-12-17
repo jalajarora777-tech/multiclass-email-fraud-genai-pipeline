@@ -1,0 +1,12 @@
+{
+  "audited_at_utc": "2026-12-17T04:19:34.238809+00:00",
+  "charts_ready": 0,
+  "charts_expected": 2,
+  "so_what_takeaways": {
+    "class_distribution": "Imbalanced normal/spam/fraud counts show why accuracy alone is misleading; Macro F1 and Fraud Recall drive model selection and threshold tuning.",
+    "feature_spread_outliers": "Higher medians and right-skewed outliers in message length, URLs, and uppercase ratio across spam/fraud motivate median imputation, scaling, and ensemble/linear modeling.",
+    "feature_correlation": "Redundant length/URL features alongside distinct keyword indicators support L2 regularization and feature subsampling without over-relying on any single signal.",
+    "confusion_matrix": "Explicitly isolates fraud false negatives (fraud predicted as normal or spam) so high-risk borderline emails can be caught via threshold tuning or GenAI triage.",
+    "model_comparison": "Contrasts Precision, Recall, and F1 across linear, tree, and ensemble classifiers to anchor the ML baseline before benchmarking structured Gemini + Pydantic triage."
+  }
+}

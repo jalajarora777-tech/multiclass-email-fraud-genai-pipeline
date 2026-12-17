@@ -1,0 +1,52 @@
+{
+  "stage": "step_4",
+  "status": "READY_FOR_REVIEW",
+  "artifact_dir": "/content/artifacts",
+  "test_set_size": 20,
+  "triaged_records_count": 10,
+  "error_cases_count": 0,
+  "hybrid_routing_workload": {
+    "GENAI_TRIAGE_QUEUE_count": 10,
+    "GENAI_TRIAGE_QUEUE_pct": 50.0,
+    "FAST_ML_PATH_count": 10,
+    "FAST_ML_PATH_pct": 50.0
+  },
+  "error_taxonomy": [
+    {
+      "error_pattern": "FRAUD_FN_RECOVERED_BY_GENAI",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "error_pattern": "PERSISTENT_FRAUD_FALSE_NEGATIVE",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "error_pattern": "ML_ERROR_CORRECTED_BY_GENAI",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "error_pattern": "ML_CORRECT_GENAI_OVERRIDE",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "error_pattern": "SHARED_ML_AND_GENAI_ERROR",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "error_pattern": "AGREED CLASSIFICATION",
+      "count": 10,
+      "share_pct": 100.0
+    }
+  ],
+  "step4_artifacts": {
+    "genai_triage_results_csv": "/content/artifacts/step4_genai_triage_results.csv",
+    "error_pattern_summary_csv": "/content/artifacts/step4_2_error_pattern_summary.csv",
+    "triaged_error_cases_csv": "/content/artifacts/step4_2_triaged_error_cases.csv",
+    "hybrid_routing_plan_csv": "/content/artifacts/step4_3_hybrid_routing_plan.csv"
+  }
+}
